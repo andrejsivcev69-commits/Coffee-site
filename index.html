@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Зерно — спешелти-кофейня в Москве</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<svg style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="bean" viewBox="0 0 48 48"><g transform="rotate(37 24 24)" fill="currentColor"><path d="M22 2C-1 5 4 46 25 46C34 31 12 23 22 2"/><path d="M26 2C46 2 45 42 29 45C38 26 15 20 26 2"/></g></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12H21M13 4l8 8-8 8"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0"/><circle cx="12" cy="10" r="2.8"/></symbol>
+</defs></svg>
+<main>
+<section id="home">
+<div class="photos" aria-hidden="true"><img src="0.jpg" class="active" fetchpriority="high" alt=""><img src="1.jpg" alt=""><img src="8.jpg" alt=""></div>
+<header>
+<a class="logo" href="#home"><svg><use href="#bean"/></svg>Зерно</a>
+<nav id="links"><a href="#menu">Меню</a><a href="#about">О кофейне</a><a href="#visit">Контакты</a></nav>
+<a class="route" href="#visit"><svg><use href="#pin"/></svg>Как добраться</a>
+<button class="burger" aria-controls="links" aria-expanded="false" aria-label="Навигация"><span></span><span></span></button>
+</header>
+<div class="intro">
+<div class="kicker"><i></i>Спешелти-кофейня в Москве</div>
+<h1>Время для<br><em>кофе.<svg viewBox="0 0 90 90" aria-hidden="true"><path d="M10 46Q13 24 26 6M33 59Q51 38 72 29M44 78L85 72"/></svg></em></h1>
+<a class="cta" href="#menu">Смотреть меню <svg><use href="#arrow"/></svg></a>
+</div>
+<div class="base">
+<a href="#visit" class="place"><svg><use href="#pin"/></svg><div>Покровка, 17<small>Ежедневно с 8:00 до 22:00</small></div></a>
+</div>
+</section>
+<div class="ribbon" aria-hidden="true">
+<div class="track"><div><span>Капучино</span><span>Американо</span><span>Латте</span><span>Эспрессо</span><span>Воронка V60</span><span>Айс-латте</span></div></div>
+</div>
+<section id="menu" class="block">
+<h2>Меню<span>.</span></h2>
+<div class="tabs"><button aria-pressed="true">Классика</button><button aria-pressed="false">Холодный кофе</button><button aria-pressed="false">Альтернатива</button></div>
+<div class="items" aria-live="polite"></div>
+</section>
+<section id="about" class="block">
+<img src="2.jpg" alt="Друзья за чашкой кофе" loading="lazy">
+<div><h2>О кофейне<span>.</span></h2>
+<p>«Зерно» — маленькая кофейня на Покровке. С утра здесь пахнет свежим помолом, днём за большим столом встречаются друзья, а у окна можно почитать в тишине.</p>
+<p>Для эспрессо выбираем зерно с нотами шоколада и орехов. Для фильтра ищем яркие фруктовые сорта. Спросите бариста, что сегодня в воронке.</p></div>
+</section>
+<section id="visit" class="block"><div><h2>Ждём вас<span>.</span></h2><p>Москва, улица Покровка, 17<br>Ежедневно с 8:00 до 22:00</p>
+<a class="cta" target="_blank" rel="noopener" href="https://yandex.ru/maps/?text=Москва%2C%20Покровка%2C%2017">Открыть на карте <svg><use href="#arrow"/></svg></a></div>
+<img loading="lazy" src="7.jpg" alt="Вывеска кафе"></section>
+</main>
+<footer><a class="logo" href="#home"><svg><use href="#bean"/></svg>Зерно</a><a href="#home">Наверх ↑</a></footer>
+</body></html>
+
